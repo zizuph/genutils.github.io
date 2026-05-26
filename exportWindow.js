@@ -63,7 +63,7 @@
 
     // 4. Load jQWidgets bundle (if not present)
     if (!$.fn.jqxWindow) {
-      await loadScript('https://cdn.jsdelivr.net/npm/jqwidgets-framework@24.0.1/jqwidgets/jqx-all.js');
+      await loadScript('https://jqwidgets.com/public/jqwidgets/jqx-all.js');
     }
   }
 
