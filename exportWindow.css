@@ -9457,7 +9457,7 @@ input[type=number].jqx-input {
 
 @font-face {
     font-family: jqx-icons;
-    src: local("./font/jqx-icons"), url("https://genutils.github.io/fonts/jqx-icons.woff2") format("woff2"), url("https://genutils.github.io/fonts/jqx-icons.woff") format("woff"), url("https://getutils.github.io/fonts/jqx-icons.ttf") format("truetype"), url("https://genutils.github.io/fonts/jqx-icons.eot") format("embedded-opentype");
+    src: local("./font/jqx-icons"), url("https://zizuph.github.io/genutils/fonts/jqx-icons.woff2") format("woff2"), url("https://zizuph.github.io/genutils/fonts/jqx-icons.woff") format("woff"), url("https://getutils.github.io/fonts/jqx-icons.ttf") format("truetype"), url("https://zizuph.github.io/genutils/fonts/jqx-icons.eot") format("embedded-opentype");
     -moz-osx-font-smoothing: grayscale;
     -webkit-font-smoothing: antialiased;
     display: inline-block;
